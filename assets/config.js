@@ -7,6 +7,9 @@ window.LEWKS = {
   /* 表单接收地址（东京 VPS + Cloudflare Tunnel）。留空 = 表单只提示打电话 */
   formEndpoint: "https://api.lewks.net/lead",
 
+  /* AI 在线客服接口（同一台 VPS，DeepSeek 代理）。留空 = 不显示客服气泡 */
+  chatEndpoint: "https://api.lewks.net/chat",
+
   /* 微信二维码图片，把图片放到 assets/ 后填路径，例：assets/wechat-qr.png */
   wechatQR: "",
 
