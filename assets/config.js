@@ -4,9 +4,8 @@ window.LEWKS = {
   phone: "190-6446-1696",
   phoneRaw: "19064461696",
 
-  /* Formspree 表单地址。例：https://formspree.io/f/abcdwxyz
-     留空 = 表单暂未接通，提交时会提示直接电话/微信联系 */
-  formEndpoint: "",
+  /* 表单接收地址（东京 VPS + Cloudflare Tunnel）。留空 = 表单只提示打电话 */
+  formEndpoint: "https://api.lewks.net/lead",
 
   /* 微信二维码图片，把图片放到 assets/ 后填路径，例：assets/wechat-qr.png */
   wechatQR: "",
