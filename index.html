@@ -1,241 +1,1438 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>金华本地保安保洁需求对接入口 | Lewks 乐客思</title>
-<meta name="description" content="金华保安、保洁需求对接。提交需求，Lewks 帮你匹配金华本地持证保安公司、正规保洁家政公司，由合作公司报价、签约、履约。不收取客户费用。电话 190-6446-1696。">
-<meta name="keywords" content="金华保安服务,金华临时保安,金华活动安保,金华保洁公司,金华开荒保洁多少钱一平,金华家政保洁多少钱一小时,金华钟点工保洁,金华空调清洗上门">
-<link rel="canonical" href="https://lewks.net/">
-<link rel="stylesheet" href="/assets/style.css">
-<script src="/assets/config.js?v=2"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>鹿克斯 lewks.net｜浙江物业行业资讯平台（金华·武义·义乌·杭州·宁波）</title>
+  <meta name="description" content="鹿克斯 lewks.net 为浙江地区物业行业资讯平台，涵盖杭州、宁波、金华、武义、义乌、温州等浙江各地市，提供物业岗位资讯、本地物业招标资讯摘要及技能考证意向登记。" />
+  <style>
+    :root {
+      --bg: #f4f6fa;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --ink-2: #334155;
+      --muted: #64748b;
+      --line: #e2e8f0;
+      --brand: #1d4ed8;
+      --brand-2: #2563eb;
+      --brand-dark: #1e3a8a;
+      --brand-soft: #eff6ff;
+      --gold: #d97706;
+      --gold-soft: #fffbeb;
+      --gold-line: #fde68a;
+      --emerald: #059669;
+      --emerald-soft: #ecfdf5;
+      --navy: #0b1528;
+      --radius: 16px;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.07);
+      --shadow-lg: 0 20px 45px rgba(15, 23, 42, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* 1. 顶部全局合规栏（精致紧凑可展开） */
+    .compliance-bar {
+      background: var(--navy);
+      color: #cbd5e1;
+      font-size: 12.5px;
+      padding: 9px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .compliance-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .compliance-summary {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 1;
+      min-width: 260px;
+    }
+    .compliance-badge {
+      background: rgba(245, 158, 11, 0.16);
+      color: #fbbf24;
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      font-weight: 700;
+      font-size: 11px;
+      padding: 2px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .compliance-toggle {
+      background: rgba(255, 255, 255, 0.08);
+      color: #e2e8f0;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 999px;
+      padding: 3px 11px;
+      font-size: 11.5px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: 0.15s;
+    }
+    .compliance-toggle:hover { background: rgba(255, 255, 255, 0.16); }
+    .compliance-full {
+      display: none;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.14);
+      color: #94a3b8;
+      line-height: 1.6;
+    }
+    .compliance-full.open { display: block; }
+    .compliance-bar strong { color: #f8fafc; }
+
+    /* 导航栏 */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 20px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2px solid #e2e8f0;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.22);
+      flex-shrink: 0;
+    }
+    .brand-mark img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+    .brand-name {
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .brand-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      align-items: center;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--ink-2);
+      font-size: 14.5px;
+      font-weight: 600;
+      transition: color 0.15s;
+    }
+    .nav-links a:hover { color: var(--brand); }
+    .nav-actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    /* 按钮体系 */
+    .btn {
+      border: none;
+      border-radius: 10px;
+      padding: 10px 18px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--brand) 0%, var(--brand-2) 100%);
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25);
+    }
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.34);
+    }
+    .btn-ghost {
+      background: #fff;
+      color: var(--ink-2);
+      border: 1px solid var(--line);
+    }
+    .btn-ghost:hover {
+      border-color: var(--brand);
+      color: var(--brand);
+      background: var(--brand-soft);
+    }
+
+    /* Hero 大气门户区 + 建筑网格纹理 */
+    .hero-wrap {
+      background: radial-gradient(circle at 85% 15%, rgba(59, 130, 246, 0.28), transparent 45%),
+                  radial-gradient(circle at 10% 80%, rgba(16, 185, 129, 0.16), transparent 40%),
+                  linear-gradient(135deg, #091224 0%, #122444 55%, #163363 100%);
+      color: #fff;
+      padding: 52px 0 60px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-wrap::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 40px 40px;
+      pointer-events: none;
+    }
+    .mascot-showcase {
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      padding: 3px;
+      background: linear-gradient(135deg, #fbbf24, #3b82f6);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+      flex-shrink: 0;
+    }
+    .mascot-showcase img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #93c5fd;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      margin: 0 0 14px;
+      font-size: 38px;
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .hero h1 span {
+      background: linear-gradient(90deg, #60a5fa, #34d399);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-desc {
+      margin: 0 0 24px;
+      color: #cbd5e1;
+      font-size: 16px;
+      max-width: 540px;
+    }
+    .hero-metrics {
+      display: flex;
+      gap: 28px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      flex-wrap: wrap;
+    }
+    .metric strong {
+      display: block;
+      font-size: 20px;
+      font-weight: 800;
+      color: #fff;
+    }
+    .metric span {
+      font-size: 12.5px;
+      color: #94a3b8;
+    }
+
+    /* 右侧 5 大入口 Bento 面板 */
+    .portal-panel {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 18px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .portal-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 14px;
+      padding: 16px;
+      color: #fff;
+      text-decoration: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
+      transition: all 0.2s ease;
+    }
+    .portal-card.wide {
+      grid-column: 1 / -1;
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.45), rgba(16, 185, 129, 0.28));
+      border-color: rgba(147, 197, 253, 0.35);
+    }
+    .portal-card:hover {
+      background: #fff;
+      color: var(--ink);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+    }
+    .portal-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      background: rgba(255, 255, 255, 0.14);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .portal-card:hover .portal-icon {
+      background: var(--brand-soft);
+      color: var(--brand);
+    }
+    .portal-card strong {
+      display: block;
+      font-size: 14.5px;
+      font-weight: 700;
+    }
+    .portal-card small {
+      font-size: 12px;
+      opacity: 0.78;
+    }
+
+    /* 防骗警示条 */
+    .scam-strip {
+      margin-top: -22px;
+      position: relative;
+      z-index: 10;
+      background: var(--surface);
+      border: 1px solid var(--gold-line);
+      border-left: 5px solid var(--gold);
+      border-radius: 14px;
+      padding: 14px 20px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .scam-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #78350f;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    /* 板块通用排版 */
+    section {
+      margin-top: 56px;
+    }
+    .sec-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    .sec-kicker {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--brand);
+      margin-bottom: 4px;
+    }
+    .sec-header h2 {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .sec-note {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .disclaimer-pill {
+      background: #eef2f8;
+      border: 1px solid #dbe4f0;
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 13px;
+      color: var(--ink-2);
+      margin-bottom: 20px;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+
+    /* 筛选控制台 */
+    .filter-bar {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .filter-top {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .search-box {
+      flex: 1;
+      min-width: 240px;
+      position: relative;
+    }
+    .search-box input {
+      width: 100%;
+      padding: 10px 14px 10px 38px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      font-size: 14px;
+      background: #f8fafc;
+      outline: none;
+      transition: 0.15s;
+    }
+    .search-box input:focus {
+      background: #fff;
+      border-color: var(--brand);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    }
+    .search-box svg {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+    }
+    .filter-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .filter-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+      min-width: 48px;
+    }
+    .chip {
+      border: 1px solid var(--line);
+      background: #f8fafc;
+      color: var(--ink-2);
+      padding: 6px 15px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .chip:hover { border-color: var(--brand); color: var(--brand); }
+    .chip.active {
+      background: var(--brand);
+      color: #fff;
+      border-color: var(--brand);
+      box-shadow: 0 3px 10px rgba(37, 99, 235, 0.22);
+    }
+
+    /* 卡片网格 */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: #cbd5e1;
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .card-title {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.4;
+    }
+    .salary-tag {
+      background: #fff1f2;
+      color: #be123c;
+      font-weight: 800;
+      font-size: 13.5px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      white-space: nowrap;
+    }
+    .tag-row {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin: 10px 0;
+    }
+    .tag {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 6px;
+      background: var(--brand-soft);
+      color: var(--brand);
+    }
+    .tag.neutral {
+      background: #f1f5f9;
+      color: #475569;
+    }
+    .tag.green {
+      background: var(--emerald-soft);
+      color: var(--emerald);
+    }
+    .card-meta {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin: 0;
+    }
+    .card-meta strong { color: var(--ink-2); }
+    .card-foot {
+      padding-top: 14px;
+      border-top: 1px dashed var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    /* 招标表格风卡片 */
+    .tender-card {
+      border-top: 3px solid var(--brand);
+    }
+
+    /* FAQ 手风琴/网格 */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .faq-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-sm);
+    }
+    .faq-card h4 {
+      margin: 0 0 8px;
+      font-size: 15.5px;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .faq-q {
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: var(--brand-soft);
+      color: var(--brand);
+      font-size: 12px;
+      font-weight: 800;
+      display: inline-grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .faq-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--muted);
+      padding-left: 30px;
+    }
+
+    /* 页脚 */
+    footer {
+      margin-top: 64px;
+      background: var(--navy);
+      color: #94a3b8;
+      padding: 44px 0 36px;
+      font-size: 13px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    footer h4 {
+      margin: 0 0 10px;
+      color: #f8fafc;
+      font-size: 14.5px;
+    }
+    .footer-bottom {
+      padding-top: 18px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* 弹窗 */
+    .modal-mask {
+      position: fixed;
+      inset: 0;
+      background: rgba(11, 21, 40, 0.65);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      padding: 16px;
+    }
+    .modal-mask.open { display: flex; }
+    .modal {
+      background: #fff;
+      width: 100%;
+      max-width: 520px;
+      border-radius: 20px;
+      padding: 26px;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: var(--shadow-lg);
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    .modal-head h3 { margin: 0; font-size: 19px; font-weight: 800; }
+    .close-btn {
+      background: #f1f5f9;
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+      color: var(--ink-2);
+    }
+    .form-group { margin-bottom: 14px; }
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--ink-2);
+    }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-size: 14px;
+      font-family: inherit;
+      outline: none;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      border-color: var(--brand);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    }
+    .agree-box {
+      background: #f8fafc;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13px;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      margin: 14px 0;
+      color: var(--ink-2);
+    }
+    .agree-box input { margin-top: 3px; }
+    .success-banner {
+      display: none;
+      background: var(--emerald-soft);
+      color: #065f46;
+      border: 1px solid #a7f3d0;
+      padding: 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      margin-top: 12px;
+    }
+
+    /* 流程保障条 */
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .trust-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      box-shadow: var(--shadow-sm);
+    }
+    .trust-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--brand), var(--brand-2));
+      color: #fff;
+      font-weight: 800;
+      font-size: 15px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .trust-card h4 { margin: 0 0 4px; font-size: 15.5px; font-weight: 800; }
+    .trust-card p { margin: 0; font-size: 13px; color: var(--muted); }
+
+    /* 弹窗动画 */
+    @keyframes modalIn {
+      from { opacity: 0; transform: translateY(10px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .modal-mask.open .modal { animation: modalIn 0.2s ease-out; }
+
+    /* 返回顶部 */
+    .back-top {
+      position: fixed;
+      right: 22px;
+      bottom: 24px;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: var(--shadow-md);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      z-index: 30;
+      transition: 0.2s;
+    }
+    .back-top:hover { background: var(--brand); transform: translateY(-2px); }
+
+    @media (max-width: 960px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .grid-3, .trust-grid { grid-template-columns: 1fr; }
+      .faq-grid, .footer-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero h1 { font-size: 28px; }
+    }
+    @media (max-width: 560px) {
+      .container { padding: 0 14px; }
+      .nav-inner { height: 62px; }
+      .brand-sub { display: none; }
+      .nav-actions .btn-ghost { display: none; }
+      .hero-wrap { padding: 28px 0 40px; }
+      .hero h1 { font-size: 25px; }
+      .portal-panel { grid-template-columns: 1fr; padding: 12px; }
+      .portal-card { padding: 13px; }
+      .scam-strip { padding: 12px 14px; }
+      .card { padding: 16px; }
+      .back-top { right: 14px; bottom: 16px; width: 38px; height: 38px; }
+    }
+  </style>
 </head>
 <body>
 
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="logo" href="/">Lewks<span>.net</span><b>乐客思</b><em>金华保安保洁对接</em></a>
-    <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false">☰</button>
-    <nav class="nav">
-      <a href="/">首页</a>
-      <a href="/security/">保安需求</a>
-      <a href="/cleaning/">保洁预约</a>
-      <a href="/trust/">合作资质与保障</a>
-      <a href="/contact/">联系与FAQ</a>
-    </nav>
-    <a class="header-call" href="tel:19064461696">190-6446-1696</a>
-  </div>
-</header>
-
-<section class="hero">
-  <div class="wrap">
-    <span class="kicker">金华市区（婺城 · 金东）及周边区县</span>
-    <h1>金华本地保安保洁，帮你对接正规公司</h1>
-    <p>Lewks 不是服务商。你提交需求，我们帮你匹配金华本地持证/持照的合作公司，由他们报价、签约、履约。</p>
-    <div class="actions">
-      <a class="btn btn-primary" href="/security/">保安需求咨询</a>
-      <a class="btn btn-ghost" href="/cleaning/">保洁预约报价（商业 &amp; 家政）</a>
-    </div>
-    <p class="note">急事请直接拨打 <a href="tel:19064461696" style="color:#9fe3e3">190-6446-1696</a>　·　通常 2 小时内回复</p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <h2>服务范围</h2>
-    <p class="lead">只对接金华本地的需求。以下类型都能提交，不在范围内的也会人工判断是否可对接。</p>
-    <div class="grid grid-3" style="margin-top:22px">
-      <div class="card">
-        <span class="tag">保安</span>
-        <h3>门卫 · 巡逻 · 临时安保 · 活动安保</h3>
-        <ul>
-          <li>小区/园区门岗、24 小时值守</li>
-          <li>厂区巡逻、仓库看护</li>
-          <li>临时安保、开业/展会/活动支援</li>
-        </ul>
+  <!-- 1. 顶部全局合规声明（精致单行 + 一键展开全文） -->
+  <div class="compliance-bar">
+    <div class="container">
+      <div class="compliance-inner">
+        <div class="compliance-summary">
+          <span class="compliance-badge">平台合规声明</span>
+          <span>鹿克斯 lewks.net 为<strong>行业资讯平台</strong>（非中介、非办学、非招标代理），<strong>不向求职者收取任何意向登记服务费</strong>。</span>
+        </div>
+        <button class="compliance-toggle" onclick="document.getElementById('fullCompliance').classList.toggle('open')">展开完整声明 ▾</button>
       </div>
-      <div class="card">
-        <span class="tag">商业保洁</span>
-        <h3>日常 · 开荒 · 深度 · 地毯 · 外墙</h3>
-        <ul>
-          <li>写字楼、门店、厂区日常保洁</li>
-          <li>装修后开荒保洁（粗开荒 / 精开荒）</li>
-          <li>地毯清洗、外墙/外幕墙清洗</li>
-        </ul>
-      </div>
-      <div class="card">
-        <span class="tag">家政保洁</span>
-        <h3>钟点工 · 深度 · 家电 · 玻璃 · 新房开荒</h3>
-        <ul>
-          <li>家庭日常保洁（钟点工）</li>
-          <li>家庭深度保洁、玻璃清洗</li>
-          <li>空调/油烟机/洗衣机清洗、新房开荒</li>
-        </ul>
+      <div class="compliance-full" id="fullCompliance">
+        ⚠️ 提示：鹿克斯 lewks.net 为<strong>行业资讯平台</strong>，非人力资源中介机构、非职业办学机构、非招投标代理机构。岗位、培训、招标资讯由合作企业 / 公共政务渠道提供；本站仅收集意向线索、展示资讯摘要，<strong>不参与劳务合同签订、培训缴费、投标报名</strong>，所有交易纠纷由当事双方自行协商处理。本站<strong>不向求职者收取任何意向登记服务费</strong>。
       </div>
     </div>
   </div>
-</section>
 
-<section class="section alt">
-  <div class="wrap">
-    <h2>对接流程</h2>
-    <p class="lead">从提交到履约，四个步骤。Lewks 只做对接和协调，服务与合同由合作公司承担。</p>
-    <div class="steps" style="margin-top:22px">
-      <div class="step"><h4>你提交需求</h4><p>填表或直接打电话，说清服务类型、地点和时间。</p></div>
-      <div class="step"><h4>Lewks 联系确认</h4><p>通常 2 小时内回电，确认细节和要求。</p></div>
-      <div class="step"><h4>匹配本地正规公司报价</h4><p>由持证/持照合作公司出具方案与明细报价。</p></div>
-      <div class="step"><h4>公司签约履约，Lewks 跟进协调</h4><p>你与合作公司直接签约结算，过程中有问题 Lewks 协助沟通。</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <h2>合作公司资质</h2>
-    <p class="lead">对接前核对原件，展示均取得合作公司书面授权。</p>
-    <div class="grid grid-4" style="margin-top:22px">
-      <div class="card"><h3 style="font-size:16px">《保安服务许可证》</h3><p class="muted" style="font-size:14px;margin:0">合作保安公司提供，编号脱敏展示。</p></div>
-      <div class="card"><h3 style="font-size:16px">营业执照</h3><p class="muted" style="font-size:14px;margin:0">保洁 / 家政合作公司，经营范围含保洁服务。</p></div>
-      <div class="card"><h3 style="font-size:16px">公众责任险</h3><p class="muted" style="font-size:14px;margin:0">合作公司投保，保额可见。</p></div>
-      <div class="card"><h3 style="font-size:16px">家政险 / 健康证</h3><p class="muted" style="font-size:14px;margin:0">家政人员健康证由合作公司提供并核验。</p></div>
-    </div>
-    <p class="muted" style="margin-top:14px;font-size:14px">证件图片见 <a href="/trust/">合作资质与保障</a> 页。以上资质由合作公司提供，Lewks 已核验原件，展示已获授权。</p>
-  </div>
-</section>
-
-<section class="section alt">
-  <div class="wrap">
-    <h2>服务保障</h2>
-    <div class="grid grid-2" style="margin-top:20px">
-      <div class="card">
-        <h3>报价由合作公司出具，Lewks 不向客户额外收费</h3>
-        <p class="muted" style="margin:0">你直接与合作公司结算，价格以他们的报价单为准。Lewks 从合作公司端获取渠道费用，不影响你的价格。</p>
-      </div>
-      <div class="card">
-        <h3>合作公司均持证/持照经营</h3>
-        <p class="muted" style="margin:0">保安公司持《保安服务许可证》；保洁、家政公司持营业执照，具备相应经营范围。</p>
-      </div>
-      <div class="card">
-        <h3>家政服务人员持健康证上岗</h3>
-        <p class="muted" style="margin:0">健康证由合作公司提供并核验；签约前你也可以要求查看原件。</p>
-      </div>
-      <div class="card">
-        <h3>服务过程中如有问题，Lewks 协助沟通</h3>
-        <p class="muted" style="margin:0">先联系 Lewks，协助你与合作公司协调处理。实际服务责任由合作公司及其保险承担。</p>
+  <!-- 导航栏 -->
+  <header>
+    <div class="container nav-inner">
+      <a class="brand" href="#">
+        <div class="brand-mark"><img src="deer-mascot.jpg" alt="鹿克斯品牌形象" /></div>
+        <div class="brand-text">
+          <span class="brand-name">鹿克斯 lewks.net</span>
+          <span class="brand-sub">浙江物业行业资讯门户</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#jobs">岗位资讯</a>
+        <a href="#tender">招标资讯</a>
+        <a href="#training">考证培训</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-ghost" onclick="openModal('jobSubmit')">企业发布</button>
+        <button class="btn btn-primary" onclick="openModal('jobLead')">免费意向登记</button>
       </div>
     </div>
-  </div>
-</section>
+  </header>
 
-<section class="section" id="ask">
-  <div class="wrap split">
-    <div>
-      <h2>提交需求，等待 Lewks 联系</h2>
-      <p class="lead">填得越具体，匹配越快。不确定的字段可以留空，电话里确认。</p>
-      <form class="form-card" data-lewks-form data-submit-text="提交，等待 Lewks 联系" style="margin-top:18px">
-        <div class="field-row">
-          <div class="field">
-            <label for="h-name">姓名</label>
-            <input id="h-name" name="name" type="text" placeholder="怎么称呼你" required>
-          </div>
-          <div class="field">
-            <label for="h-phone">电话</label>
-            <input id="h-phone" name="phone" type="tel" inputmode="tel" placeholder="方便联系的手机号" required>
+  <!-- Hero 门户头图 + 5大入口 -->
+  <div class="hero-wrap">
+    <div class="container hero-grid">
+      <div class="hero">
+        <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;flex-wrap:wrap;">
+          <div class="mascot-showcase"><img src="deer-mascot.jpg" alt="鹿克斯吉祥物" /></div>
+          <div class="hero-pill" style="margin-bottom:0;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            浙江物业资讯 · 登记全程免费 · 授权合规对接
           </div>
         </div>
-        <div class="field">
-          <label for="h-type">服务类型</label>
-          <select id="h-type" name="type" required>
-            <option value="">请选择</option>
-            <option>保安</option>
-            <option>商业保洁</option>
-            <option>家政保洁</option>
-          </select>
+        <h1>立足金华 · 服务全浙江<br><span>物业行业综合资讯平台</span></h1>
+        <p class="hero-desc">覆盖浙江各地市（杭州、宁波、温州、金华、武义、义乌等），汇集物业企业岗位资讯、公开招标摘要与备案技能考证意向登记——信息透明、登记免费、授权对接。</p>
+        <div class="hero-metrics">
+          <div class="metric"><strong>浙江全省</strong><span>杭州/宁波/金华/义乌/武义等</span></div>
+          <div class="metric"><strong>0 元登记</strong><span>不收求职者任何费用</span></div>
+          <div class="metric"><strong>每日更新</strong><span>公开政务招标摘要</span></div>
         </div>
-        <div class="field">
-          <label for="h-addr">地址 <span class="hint">（城市 + 区，例：金华市婺城区）</span></label>
-          <input id="h-addr" name="addr" type="text" placeholder="金华市婺城区">
+      </div>
+
+      <!-- 5大业务主入口 -->
+      <div class="portal-panel">
+        <a class="portal-card" href="#jobs">
+          <div class="portal-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+          </div>
+          <div>
+            <strong>找物业岗位资讯</strong>
+            <small>保安/保洁/工程/护工</small>
+          </div>
+        </a>
+        <button class="portal-card" onclick="openModal('jobSubmit')">
+          <div class="portal-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>
+          </div>
+          <div>
+            <strong>企业提交岗位资讯</strong>
+            <small>人工核验后上线展示</small>
+          </div>
+        </button>
+        <a class="portal-card" href="#tender">
+          <div class="portal-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          </div>
+          <div>
+            <strong>物业招标资讯</strong>
+            <small>摘要展示 + 原文直达</small>
+          </div>
+        </a>
+        <a class="portal-card" href="#training">
+          <div class="portal-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <div>
+            <strong>技能考证培训</strong>
+            <small>消控/电工/备案机构</small>
+          </div>
+        </a>
+        <button class="portal-card wide" onclick="openModal('jobLead')">
+          <div class="portal-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+          </div>
+          <div>
+            <strong>工友求职意向免费登记（1–2个工作日对接）</strong>
+            <small>填好姓名电话，经您授权后直接推送给合作用工企业联系</small>
+          </div>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <!-- 2. 防骗警示条 -->
+    <div class="scam-strip">
+      <div class="scam-left">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        <span>防骗提醒：任何收取押金、服装费、预收费均为骗局；本站对工友意向登记全程不收任何服务费。</span>
+      </div>
+      <a href="#faq" class="btn btn-ghost" style="padding: 6px 12px; font-size: 12.5px;">了解如何保障权益 →</a>
+    </div>
+
+    <!-- 3. 岗位资讯板块 -->
+    <section id="jobs">
+      <div class="sec-header">
+        <div>
+          <div class="sec-kicker">Property Job Information</div>
+          <h2>本地物业岗位资讯</h2>
         </div>
-        <div class="field">
-          <label for="h-desc">需求简述 <span class="hint">（选填）</span></label>
-          <textarea id="h-desc" name="desc" placeholder="例：小区门岗 2 人，24 小时长期；或 90㎡ 新房开荒保洁"></textarea>
+        <span class="sec-note">合作企业直供资讯 · 人工核验企业资质</span>
+      </div>
+
+      <div class="disclaimer-pill">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2" style="flex-shrink:0;margin-top:2px;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        <div><strong>用工板块免责：</strong>本站仅展示用工资讯、登记求职意向信息，<strong>不提供职业中介服务</strong>。企业资质由本站人工核验，但不保证用工信息无偏差；面试、劳动合同、薪资社保、用工纠纷全部由用工企业与求职人员自行承担。提交信息即代表同意授权本站将您的意向信息交付合作用工企业联系。本站不承诺一定收到面试邀约。</div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-top">
+          <div class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" id="keywordInput" placeholder="搜索岗位名称、小区或关键词（如：门岗、电工、白班）..." oninput="renderJobs()" />
+          </div>
+          <span class="sec-note" id="jobCountText">共 6 条岗位资讯</span>
         </div>
-        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
-        <button class="btn btn-primary btn-block" type="submit">提交，等待 Lewks 联系</button>
-        <p class="form-note">提交即表示同意我们通过电话/微信与你联系。信息仅用于需求对接，详见 <a href="/privacy/">隐私政策</a>。</p>
-        <div class="form-status"></div>
+          <div class="filter-row" id="areaFilters">
+          <span class="filter-label">地区：</span>
+          <button class="chip active" data-area="全部">全部浙江</button>
+          <button class="chip" data-area="金华">金华</button>
+          <button class="chip" data-area="武义">武义</button>
+          <button class="chip" data-area="义乌">义乌</button>
+          <button class="chip" data-area="杭州">杭州</button>
+          <button class="chip" data-area="宁波">宁波</button>
+          <button class="chip" data-area="温州">温州</button>
+          <button class="chip" data-area="其他地市">其他地市</button>
+        </div>
+        <div class="filter-row" id="typeFilters">
+          <span class="filter-label">工种：</span>
+          <button class="chip active" data-type="全部">全部工种</button>
+          <button class="chip" data-type="保安">保安</button>
+          <button class="chip" data-type="保洁">保洁</button>
+          <button class="chip" data-type="绿化">绿化</button>
+          <button class="chip" data-type="物业工程">物业工程</button>
+          <button class="chip" data-type="居家护工">居家护工</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="jobGrid"></div>
+    </section>
+
+    <!-- 4. 物业招标资讯板块 -->
+    <section id="tender">
+      <div class="sec-header">
+        <div>
+          <div class="sec-kicker">Public Tender Abstracts</div>
+          <h2>本地物业招标资讯摘要</h2>
+        </div>
+        <span class="sec-note">每日自动抓取公开渠道摘要 · 点击直达官方公告原文</span>
+      </div>
+
+      <div class="disclaimer-pill">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2" style="flex-shrink:0;margin-top:2px;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        <div><strong>招标资讯免责：</strong>本板块资讯为自动采集公共渠道公开摘要，仅作行业资讯展示。项目报名、标书、答疑、变更、终止、废标请以官方平台最新公告为准。本站<strong>不参与投标、不代写标书、不做招投标代理</strong>，不对信息时效性、准确性承担任何责任。</div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card tender-card">
+          <div>
+            <div class="tag-row" style="margin-top:0;">
+              <span class="tag">金华</span>
+              <span class="tag neutral">公开招标摘要</span>
+            </div>
+            <h3 class="card-title">金华市某政务中心2026年度物业管理服务采购公告</h3>
+            <p class="card-meta" style="margin-top:10px;">
+              <strong>招标人：</strong>金华市某某机关事务中心<br>
+              <strong>截止时间：</strong>2027-01-15 09:30
+            </p>
+          </div>
+          <div class="card-foot">
+            <span class="sec-note">来源：公共政务渠道</span>
+            <a class="btn btn-ghost" href="javascript:alert('正式上线后将直接跳转至官方原公告链接')">查看官方原文 ↗</a>
+          </div>
+        </div>
+
+        <div class="card tender-card">
+          <div>
+            <div class="tag-row" style="margin-top:0;">
+              <span class="tag">武义</span>
+              <span class="tag neutral">公开招标摘要</span>
+            </div>
+            <h3 class="card-title">武义县某园区保洁与绿化养护外包项目</h3>
+            <p class="card-meta" style="margin-top:10px;">
+              <strong>招标人：</strong>武义县某某开发建设有限公司<br>
+              <strong>截止时间：</strong>2027-01-18 14:00
+            </p>
+          </div>
+          <div class="card-foot">
+            <span class="sec-note">来源：公共政务渠道</span>
+            <a class="btn btn-ghost" href="javascript:alert('正式上线后将直接跳转至官方原公告链接')">查看官方原文 ↗</a>
+          </div>
+        </div>
+
+        <div class="card tender-card">
+          <div>
+            <div class="tag-row" style="margin-top:0;">
+              <span class="tag">义乌</span>
+              <span class="tag neutral">公开招标摘要</span>
+            </div>
+            <h3 class="card-title">义乌市某商业综合体安保秩序维护服务采购</h3>
+            <p class="card-meta" style="margin-top:10px;">
+              <strong>招标人：</strong>义乌市某某商业管理公司<br>
+              <strong>截止时间：</strong>2027-01-22 10:00
+            </p>
+          </div>
+          <div class="card-foot">
+            <span class="sec-note">来源：公共政务渠道</span>
+            <a class="btn btn-ghost" href="javascript:alert('正式上线后将直接跳转至官方原公告链接')">查看官方原文 ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 技能考证培训板块 -->
+    <section id="training">
+      <div class="sec-header">
+        <div>
+          <div class="sec-kicker">Vocational Certificate Leads</div>
+          <h2>技能考证意向登记</h2>
+        </div>
+        <span class="sec-note">对接具备正规办学许可的备案培训机构 · 学费直接交机构</span>
+      </div>
+
+      <div class="disclaimer-pill">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2" style="flex-shrink:0;margin-top:2px;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        <div><strong>技能培训板块免责：</strong>鹿克斯不是办学机构，不开班授课、不代收学费、不组织考试发证。课程、费用、考试、证书全部由具备正规办学许可的备案培训机构独立负责。本站不承诺证书考取、不承诺持证后就业。勾选同意即代表授权本站推送您的考证意向给备案培训机构对接。</div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div>
+            <div class="tag-row" style="margin-top:0;">
+              <span class="tag green">物业消控室必备</span>
+              <span class="tag neutral">备案机构对接</span>
+            </div>
+            <h3 class="card-title">消防设施操作员（初级 / 中级）</h3>
+            <p class="card-meta" style="margin-top:10px;">适合小区消控室值班人员及物业安保骨干，登记后由备案培训机构联系说明报名条件与考期。</p>
+          </div>
+          <div class="card-foot">
+            <span class="sec-note">本站不收报名费</span>
+            <button class="btn btn-primary" onclick="openModal('trainLead', '消防设施操作员')">登记考证意向</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="tag-row" style="margin-top:0;">
+              <span class="tag green">物业工程岗热门</span>
+              <span class="tag neutral">备案机构对接</span>
+            </div>
+            <h3 class="card-title">低压电工特种作业操作证</h3>
+            <p class="card-meta" style="margin-top:10px;">适合物业水电维修、工程维护人员，经授权后将考证意向交付备案培训学校联系。</p>
+          </div>
+          <div class="card-foot">
+            <span class="sec-note">本站不收报名费</span>
+            <button class="btn btn-primary" onclick="openModal('trainLead', '低压电工操作证')">登记考证意向</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="tag-row" style="margin-top:0;">
+              <span class="tag green">管理 / 护工提升</span>
+              <span class="tag neutral">备案机构对接</span>
+            </div>
+            <h3 class="card-title">物业项目经理 / 养老护理技能培训</h3>
+            <p class="card-meta" style="margin-top:10px;">面向物业管理人员与居家护工从业者，正规培训机构自主授课、按规定考核。</p>
+          </div>
+          <div class="card-foot">
+            <span class="sec-note">本站不收报名费</span>
+            <button class="btn btn-primary" onclick="openModal('trainLead', '物业项目经理/护工')">登记考证意向</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 服务流程与合规保障 -->
+    <section>
+      <div class="sec-header">
+        <div>
+          <div class="sec-kicker">How It Works</div>
+          <h2>三步完成安全对接</h2>
+        </div>
+        <span class="sec-note">流程透明 · 绝不代收任何费用</span>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-card">
+          <div class="trust-num">1</div>
+          <div>
+            <h4>免费提交意向</h4>
+            <p>工友或学员只需 30 秒填写姓名与联系方式，勾选授权后提交，全程 0 元。</p>
+          </div>
+        </div>
+        <div class="trust-card">
+          <div class="trust-num">2</div>
+          <div>
+            <h4>核验合作方资质</h4>
+            <p>合作物业企业均核验营业执照，培训机构均核验正规办学许可，拒绝虚假信息。</p>
+          </div>
+        </div>
+        <div class="trust-card">
+          <div class="trust-num">3</div>
+          <div>
+            <h4>1–2 个工作日联系</h4>
+            <p>经您授权后，将意向线索交付合作用工企业或备案机构直接联系您沟通详情。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ -->
+    <section id="faq">
+      <div class="sec-header">
+        <div>
+          <div class="sec-kicker">Frequently Asked Questions</div>
+          <h2>常见问题解答</h2>
+        </div>
+        <button class="btn btn-ghost" onclick="openModal('jobClose')">企业申请下架岗位</button>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-card">
+          <h4><span class="faq-q">Q</span>工友登记求职意向需要收费吗？</h4>
+          <p>完全免费。鹿克斯不向求职者收取任何登记费、押金、服装费或中介费，遇到收费均属诈骗。</p>
+        </div>
+        <div class="faq-card">
+          <h4><span class="faq-q">Q</span>提交意向后多久会有人联系我？</h4>
+          <p>经您勾选授权后，我们会在 1–2 个工作日内将您的意向线索交付合作用工企业或备案培训机构联系您。</p>
+        </div>
+        <div class="faq-card">
+          <h4><span class="faq-q">Q</span>考证培训的证书国家认可吗？</h4>
+          <p>所有课程与证书均由具备正规办学许可的备案培训机构及主管部门负责；本站不承诺包拿证或包就业。</p>
+        </div>
+        <div class="faq-card">
+          <h4><span class="faq-q">Q</span>你们能帮物业公司直接投标吗？</h4>
+          <p>不能。本站仅展示公开渠道物业招标摘要与官方原文外链，不做招投标代理、不代写标书、不参与投标。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>用工板块免责</h4>
+          <p>本站仅展示用工资讯与登记求职意向，不提供职业中介服务，不承诺录用。劳动合同及用工责任由企业与求职者自行承担。</p>
+        </div>
+        <div>
+          <h4>培训考证免责</h4>
+          <p>鹿克斯非办学机构，不授课、不代收学费、不组织考试发证，相关责任由备案培训机构独立承担。</p>
+        </div>
+        <div>
+          <h4>招标与隐私说明</h4>
+          <p>招标资讯仅展示公开摘要与原文外链，不代理投标。您提交的联系方式仅在您勾选授权后交付对应合作方对接。</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 鹿克斯 lewks.net · 浙江物业行业资讯平台</span>
+        <span>企业发布或合作咨询请点击页面顶部“企业发布”</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" title="返回顶部" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+  <!-- 弹窗表单 -->
+  <div class="modal-mask" id="modalMask" onclick="if(event.target===this) closeModal()">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="modalTitle">表单</h3>
+        <button class="close-btn" onclick="closeModal()">×</button>
+      </div>
+      <form id="modalForm" onsubmit="handleSubmit(event)">
+        <div id="formFields"></div>
+        <div class="agree-box" id="agreeWrapper">
+          <input type="checkbox" id="agreeCheck" required />
+          <label for="agreeCheck" id="agreeText"></label>
+        </div>
+        <button type="submit" id="submitBtn" class="btn btn-primary" style="width: 100%; padding: 13px;">确认提交</button>
+        <div class="success-banner" id="successBanner"></div>
+        <div class="success-banner" id="errorBanner" style="background:#fef2f2;color:#991b1b;border-color:#fecaca;"></div>
       </form>
     </div>
-    <div class="sticky-card">
-      <div class="card">
-        <h3>急事请拨</h3>
-        <a class="big-call" href="tel:19064461696" style="text-decoration:none"><span style="font-size:22px">☎</span><span class="num">190-6446-1696</span></a>
-        <div class="qr-slot" data-qr-slot style="margin-top:16px">微信二维码<br>（上传后在此显示）</div>
-        <p class="muted" style="font-size:13.5px;margin:14px 0 0">服务区域：金华市区（婺城、金东）及周边区县。通常 2 小时内联系。</p>
-      </div>
-    </div>
   </div>
-</section>
 
-<section class="section alt">
-  <div class="wrap">
-    <h2>常见问题</h2>
-    <div class="faq" style="margin-top:18px">
-      <details>
-        <summary>你们是保安保洁公司吗？</summary>
-        <p>不是。Lewks 是需求对接方。实际服务由金华本地持《保安服务许可证》的保安公司、或持营业执照的保洁/家政公司提供。</p>
-      </details>
-      <details>
-        <summary>发票谁开？</summary>
-        <p>由实际提供服务的合作公司开具。Lewks 不开发票。</p>
-      </details>
-      <details>
-        <summary>收费怎么算？Lewks 收我钱吗？</summary>
-        <p>Lewks 不向客户收取任何费用。你直接与合作公司结算，价格由合作公司报价。Lewks 从合作公司端获取渠道费用，不影响你的价格。</p>
-      </details>
-    </div>
-    <p style="margin-top:14px"><a href="/contact/">查看全部问题 →</a></p>
-  </div>
-</section>
+  <script>
+    const JOBS = [
+      { id: "J001", title: "小区白班门岗保安", area: "武义", type: "保安", salary: "3800–4500元/月", company: "武义某住宅物业项目", desc: "门岗值守、登记来访车辆，包住，月休4天。" },
+      { id: "J002", title: "园区公共区域保洁员", area: "金华", type: "保洁", salary: "3200–3800元/月", company: "金华某写字楼物业", desc: "负责楼道及大堂日常保洁，作息规律，有高温补贴。" },
+      { id: "J003", title: "物业水电工程维修工", area: "义乌", type: "物业工程", salary: "5500–7000元/月", company: "义乌某商业广场物业", desc: "需持有效电工证，负责日常水电巡检与报修处理。" },
+      { id: "J004", title: "写字楼消控室值班员", area: "杭州", type: "保安", salary: "5000–6200元/月", company: "杭州某园区物业服务公司", desc: "需持消防设施操作员证，八小时倒班，五险齐全。" },
+      { id: "J005", title: "社区居家护工（白班）", area: "宁波", type: "居家护工", salary: "4600–5800元/月", company: "宁波某社区康养服务机构", desc: "协助老人日常起居照料，就近派单，岗前有对接说明。" },
+      { id: "J006", title: "绿化养护及园区保洁", area: "温州", type: "绿化", salary: "3800–4600元/月", company: "温州某园林物业项目", desc: "负责小区草坪修剪、绿植浇灌与环境维护，不收任何押金。" }
+    ];
 
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <h4>Lewks.net 乐客思</h4>
-        <p style="margin:0 0 10px">金华本地保安保洁需求对接入口。你提需求，Lewks 帮你对接本地正规服务公司。</p>
-        <p style="margin:0">电话：<a href="tel:19064461696">190-6446-1696</a></p>
-        <p style="margin:6px 0 0">微信：扫码添加（见首页表单旁）</p>
-      </div>
-      <div>
-        <h4>页面</h4>
-        <p style="margin:0 0 6px"><a href="/security/">保安需求咨询</a></p>
-        <p style="margin:0 0 6px"><a href="/cleaning/">保洁预约报价</a></p>
-        <p style="margin:0 0 6px"><a href="/trust/">合作资质与保障</a></p>
-        <p style="margin:0"><a href="/contact/">联系与 FAQ</a></p>
-      </div>
-      <div>
-        <h4>说明</h4>
-        <p style="margin:0 0 6px">服务区域：金华市区（婺城、金东）及周边区县</p>
-        <p style="margin:0 0 6px">响应时间：通常 2 小时内</p>
-        <p style="margin:0"><a href="/privacy/">隐私政策</a></p>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>Lewks.net 为需求对接平台，实际服务由合作服务商提供。</span>
-      <span>© <span id="y">2026</span> Lewks.net · 乐客思</span>
-    </div>
-  </div>
-</footer>
+    let curArea = "全部";
+    let curType = "全部";
+    let curMode = "jobLead";
 
-<div class="call-bar">
-  <a class="call" href="tel:19064461696">☎ 190-6446-1696</a>
-  <a class="ask" href="/#ask">提交需求</a>
-</div>
+    function renderJobs() {
+      const grid = document.getElementById("jobGrid");
+      const kw = (document.getElementById("keywordInput").value || "").trim().toLowerCase();
+      const list = JOBS.filter(j => {
+        const matchArea = curArea === "全部" || j.area === curArea;
+        const matchType = curType === "全部" || j.type === curType;
+        const matchKw = !kw || (j.title + j.company + j.desc + j.area + j.type).toLowerCase().includes(kw);
+        return matchArea && matchType && matchKw;
+      });
+      document.getElementById("jobCountText").textContent = `共 ${list.length} 条岗位资讯`;
+      if (!list.length) {
+        grid.innerHTML = `<div class="card" style="grid-column: 1 / -1; text-align:center; padding: 36px;">暂未找到匹配的岗位资讯，您可以直接登记您的求职意向。<br><br><button class="btn btn-primary" onclick="openModal('jobLead')">免费登记求职意向</button></div>`;
+        return;
+      }
+      grid.innerHTML = list.map(j => `
+        <div class="card">
+          <div>
+            <div class="card-head">
+              <h3 class="card-title">${j.title}</h3>
+              <span class="salary-tag">${j.salary}</span>
+            </div>
+            <div class="tag-row">
+              <span class="tag">${j.area}</span>
+              <span class="tag neutral">${j.type}</span>
+              <span class="tag neutral">编号 ${j.id}</span>
+            </div>
+            <p class="card-meta"><strong>${j.company}</strong><br>${j.desc}</p>
+          </div>
+          <div class="card-foot">
+            <span class="sec-note">登记免费 · 授权对接</span>
+            <button class="btn btn-primary" onclick="openModal('jobLead', '${j.area}', '${j.type}')">登记意向</button>
+          </div>
+        </div>
+      `).join("");
+    }
 
-<script src="/assets/site.js?v=3"></script>
-<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
-<link rel="stylesheet" href="/assets/chat.css?v=1">
-<script src="/assets/chat.js?v=1" defer></script>
+    document.querySelectorAll("#areaFilters .chip").forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll("#areaFilters .chip").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        curArea = btn.dataset.area;
+        renderJobs();
+      };
+    });
+    document.querySelectorAll("#typeFilters .chip").forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll("#typeFilters .chip").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        curType = btn.dataset.type;
+        renderJobs();
+      };
+    });
+
+    function openModal(mode, arg1 = "", arg2 = "") {
+      curMode = mode;
+      const title = document.getElementById("modalTitle");
+      const fields = document.getElementById("formFields");
+      const agreeWrap = document.getElementById("agreeWrapper");
+      const agreeText = document.getElementById("agreeText");
+      const agreeCheck = document.getElementById("agreeCheck");
+      const banner = document.getElementById("successBanner");
+      const errBanner = document.getElementById("errorBanner");
+      const submitBtn = document.getElementById("submitBtn");
+      banner.style.display = "none";
+      errBanner.style.display = "none";
+      submitBtn.disabled = false;
+      submitBtn.textContent = "确认提交";
+      agreeCheck.checked = false;
+
+      if (mode === "jobLead") {
+        title.textContent = "工友求职意向登记（全程免费）";
+        fields.innerHTML = `
+          <div class="form-group"><label>姓名 *</label><input name="姓名" required placeholder="请输入您的姓名" /></div>
+          <div class="form-group"><label>联系电话 *</label><input name="联系电话" required type="tel" placeholder="请输入11位手机号" /></div>
+          <div class="form-group"><label>意向地区（浙江）</label><select name="意向地区"><option ${arg1==="金华"?"selected":""}>金华</option><option ${arg1==="武义"?"selected":""}>武义</option><option ${arg1==="义乌"?"selected":""}>义乌</option><option ${arg1==="杭州"?"selected":""}>杭州</option><option ${arg1==="宁波"?"selected":""}>宁波</option><option ${arg1==="温州"?"selected":""}>温州</option><option>绍兴</option><option>嘉兴</option><option>湖州</option><option>台州</option><option>丽水</option><option>衢州</option><option>舟山</option></select></div>
+          <div class="form-group"><label>意向工种</label><select name="意向工种"><option ${arg2==="保安"?"selected":""}>保安</option><option ${arg2==="保洁"?"selected":""}>保洁</option><option ${arg2==="绿化"?"selected":""}>绿化</option><option ${arg2==="物业工程"?"selected":""}>物业工程</option><option ${arg2==="居家护工"?"selected":""}>居家护工</option></select></div>
+          <div class="form-group"><label>年龄 / 从业经验（选填）</label><input name="从业经验" placeholder="例如：45岁，5年小区保安经验" /></div>
+        `;
+        agreeWrap.style.display = "flex";
+        agreeCheck.required = true;
+        agreeText.innerHTML = "我已阅读隐私说明与用工板块免责，<strong>同意鹿克斯将本人求职意向信息交付合作用工企业联系本人。</strong>";
+      } else if (mode === "trainLead") {
+        title.textContent = "技能考证意向登记";
+        fields.innerHTML = `
+          <div class="form-group"><label>姓名 *</label><input name="姓名" required placeholder="请输入您的姓名" /></div>
+          <div class="form-group"><label>联系电话 *</label><input name="联系电话" required type="tel" placeholder="请输入11位手机号" /></div>
+          <div class="form-group"><label>意向证书 *</label><input name="意向证书" required value="${arg1 || '消防设施操作员'}" /></div>
+          <div class="form-group"><label>所在地区（选填）</label><input name="所在地区" placeholder="浙江各地市（如：金华 / 武义 / 义乌 / 杭州 / 宁波）" /></div>
+        `;
+        agreeWrap.style.display = "flex";
+        agreeCheck.required = true;
+        agreeText.innerHTML = "我已阅读隐私说明与培训板块免责，<strong>同意鹿克斯将本人考证意向信息交付备案职业培训学校联系本人。</strong>";
+      } else if (mode === "jobSubmit") {
+        title.textContent = "企业提交岗位资讯";
+        fields.innerHTML = `
+          <div class="form-group"><label>企业名称 *</label><input name="企业名称" required placeholder="请输入营业执照全称" /></div>
+          <div class="form-group"><label>岗位名称 *</label><input name="岗位名称" required placeholder="例如：小区门岗保安" /></div>
+          <div class="form-group"><label>工作地点 *</label><input name="工作地点" required placeholder="浙江具体城市与区域（如：杭州滨江 / 金华武义）" /></div>
+          <div class="form-group"><label>岗位描述与薪资 *</label><textarea name="岗位描述" required rows="3" placeholder="请写明岗位职责、作息、参考薪资"></textarea></div>
+          <div class="form-group"><label>联系人与电话 *</label><input name="联系人" required placeholder="例如：王经理 138xxxxxxxx" /></div>
+        `;
+        agreeWrap.style.display = "flex";
+        agreeCheck.required = true;
+        agreeText.innerHTML = "我承诺所提交岗位信息真实有效，愿意配合核验营业执照并承担全部用工法律责任。";
+      } else if (mode === "jobClose") {
+        title.textContent = "企业申请下架岗位";
+        fields.innerHTML = `
+          <div class="form-group"><label>企业名称 *</label><input name="企业名称" required placeholder="请输入企业名称" /></div>
+          <div class="form-group"><label>岗位编号（ID） *</label><input name="岗位编号" required placeholder="例如：J001" /></div>
+          <div class="form-group"><label>下架原因 *</label><input name="下架原因" required placeholder="例如：人员已招满" /></div>
+        `;
+        agreeWrap.style.display = "none";
+        agreeCheck.required = false;
+      }
+
+      document.getElementById("modalMask").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("modalMask").classList.remove("open");
+    }
+
+    async function handleSubmit(e) {
+      e.preventDefault();
+      const banner = document.getElementById("successBanner");
+      const errBanner = document.getElementById("errorBanner");
+      const submitBtn = document.getElementById("submitBtn");
+      banner.style.display = "none";
+      errBanner.style.display = "none";
+
+      const fd = new FormData(e.target);
+      const subjects = {
+        jobLead: "【鹿克斯】工友求职意向登记",
+        trainLead: "【鹿克斯】技能考证意向登记",
+        jobSubmit: "【鹿克斯】企业提交岗位资讯",
+        jobClose: "【鹿克斯】企业申请下架岗位"
+      };
+      const payload = {
+        _subject: subjects[curMode] || "【Lewks 新线索】",
+        页面: window.location.href,
+        类型: curMode
+      };
+      for (const [k, v] of fd.entries()) {
+        if (String(v).trim()) payload[k] = String(v).trim();
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = "正在提交，请稍候...";
+
+      try {
+        const resp = await fetch("https://api.lewks.net/lead", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        const data = await resp.json().catch(() => ({}));
+        if (!resp.ok || !data.ok) throw new Error(data.error || "提交失败");
+
+        if (curMode === "jobLead") {
+          banner.textContent = "✅ 意向登记成功，我们会在 1–2 个工作日，经您授权将意向线索交付合作用工企业联系您。全程登记免费。";
+        } else if (curMode === "trainLead") {
+          banner.textContent = "✅ 考证意向登记完成，1–2 个工作日内意向线索推送备案培训机构对接；学费直接交给培训机构，本站不收报名费。";
+        } else if (curMode === "jobSubmit") {
+          banner.textContent = "✅ 岗位资讯已提交！审核通过后将自动发布到网站展示。";
+        } else {
+          banner.textContent = "✅ 下架申请已提交！核对后将及时为您下架。";
+        }
+        banner.style.display = "block";
+        e.target.reset();
+      } catch (err) {
+        errBanner.textContent = "⚠️ 提交未成功：" + (err.message || "网络异常") + "（若在本地 localhost 预览，部署到 lewks.net 正式域名后即可正常连通后台）。";
+        errBanner.style.display = "block";
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "确认提交";
+      }
+    }
+
+    renderJobs();
+  </script>
 </body>
 </html>
