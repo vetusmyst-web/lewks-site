@@ -43,6 +43,9 @@
       slot.appendChild(cap);
     } else if (CFG.wechatId) {
       slot.textContent = '微信：' + CFG.wechatId;
+    } else {
+      /* 没配二维码/微信号：隐藏占位框，别把“上传后在此显示”露给访客 */
+      slot.style.display = 'none';
     }
   });
 

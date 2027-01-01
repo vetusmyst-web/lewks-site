@@ -143,8 +143,8 @@ small { color: var(--ink-3); }
 .notice strong { color: #4d3a12; }
 
 .price-table { width: 100%; border-collapse: collapse; background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-sm); font-size: 15px; }
-.price-table th, .price-table td { padding: 12px 14px; border-bottom: 1px solid var(--line); text-align: left; }
-.price-table th { background: #f2f6f9; color: var(--navy); font-weight: 600; font-size: 14.5px; }
+.price-table th, .price-table td { padding: 13px 14px; border-bottom: 1px solid var(--line); text-align: left; }
+.price-table th { background: #e7eef6; color: var(--navy); font-weight: 700; font-size: 14.5px; letter-spacing: .01em; border-bottom: 1px solid #cddaea; }
 .price-table tr:last-child td { border-bottom: none; }
 .price-table td.num { color: var(--teal-dark); font-weight: 600; white-space: nowrap; }
 
@@ -255,3 +255,8 @@ small { color: var(--ink-3); }
   .form-card { padding: 20px; }
 }
 
+
+/* 2027-01 体检后小修：表头更清晰 + 对比度 */
+.price-table tbody tr:hover { background: #f8fbff; }
+
+html { scroll-padding-top: 84px; }
