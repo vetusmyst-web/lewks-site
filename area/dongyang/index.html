@@ -18,7 +18,7 @@
 <meta property="og:url" content="https://www.lewks.net/area/dongyang/">
 <meta property="og:image" content="https://www.lewks.net/deer-mascot.jpg">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/style.css?v=5">
 <script src="/assets/config.js?v=3"></script>
 <script src="/assets/track.js?v=1" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "东阳医院保洁怎么找？", "acceptedAnswer": {"@type": "Answer", "text": "医院保洁一般由中标物业公司统一招人。看本页「东阳在招项目」里的医院 / 学校项目，中标后就是招人窗口期。"}}, {"@type": "Question", "name": "东阳保洁工资多少？", "acceptedAnswer": {"@type": "Answer", "text": "常见 3200～3800 元/月，医院、学校类项目作息规律，部分有高温补贴。"}}, {"@type": "Question", "name": "东阳保安需要保安员证吗？", "acceptedAnswer": {"@type": "Answer", "text": "普通门岗多数先入职再办证；正规项目会统一安排保安员证培训与备案，Lewks 可帮对接备案机构。"}}]}</script>
@@ -27,13 +27,16 @@
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="logo" href="/">Lewks<span>.net</span><b>乐客思</b><em>金华保安保洁对接</em></a>
+    <a class="logo" href="/">
+      <span class="logo-mark"><img src="/deer-mascot.jpg?v=2" alt="Lewks 乐客思" width="256" height="256" decoding="async"></span>
+      <span class="logo-text"><span class="logo-name">Lewks 乐客思</span><em class="logo-sub">浙江物业行业资讯门户</em></span>
+    </a>
     <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false">☰</button>
     <nav class="nav">
-      <a href="/">首页</a>
+      <a href="/#jobs">岗位资讯</a>
+      <a href="/#tender">招标资讯</a>
       <a href="/security/">保安需求</a>
       <a href="/cleaning/">保洁预约</a>
-      <a href="/trust/">合作资质与保障</a>
       <a href="/contact/">联系与FAQ</a>
     </nav>
     <a class="header-call" href="tel:19064461696">190-6446-1696</a>
@@ -54,17 +57,10 @@
 
 <section class="section">
   <div class="wrap">
-    <p>东阳的保洁岗位有个明显特点：医院、学校这类大单位的保洁往往是整包给物业公司的，一签就是百万以上的年度项目，所以招人稳定、班次清楚。想在医院做保洁的，这类项目就是入口。</p><p>另外东阳的影视与旅游相关物业（横店一带）也有夜班值守和景区保洁岗位；建筑务工人员多，住宅小区物业岗位也常年招人。本页按东阳筛选招标与岗位，没有合适的就登记意向，有项目时通知你。</p>
-    <p class="muted" style="margin-top:14px">覆盖区域：东阳市 · 数据更新：每日 09:20 自动刷新</p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
     <h2 id="tender">东阳在招项目</h2>
     <p class="lead">来自浙江政府采购网公开公告，按开标时间排序，每天 09:20 自动更新。</p>
     <div class="grid-3" id="areaTenders" style="margin-top:18px"></div>
-    <p class="muted" id="areaTenderEmpty" style="display:none;margin-top:14px">目前没有东阳的在招公告，可以看<a href="/#tender">全省最新招标资讯</a>。</p>
+    <p class="empty-note" id="areaTenderEmpty" style="display:none;margin-top:14px">目前没有东阳的在招公告（数据每日 09:20 从浙江政府采购网同步）。可以看 <a href="/#tender">全省最新招标资讯</a>，或 <a href="/#jobs">先登记求职意向</a>，有东阳的项目时按地区通知你。</p>
     <p style="margin-top:16px"><a href="/#tender">查看全部招标资讯 →</a></p>
   </div>
 </section>
@@ -73,7 +69,7 @@
   <div class="wrap">
     <h2 id="jobs">东阳岗位资讯</h2>
     <div class="grid-3" id="areaJobs" style="margin-top:18px"></div>
-    <p class="muted" id="areaJobEmpty" style="display:none;margin-top:14px">该地区暂时没有公开岗位，可以先登记求职意向，有岗位时优先对接。</p>
+    <p class="empty-note" id="areaJobEmpty" style="display:none;margin-top:14px">该地区暂时没有公开岗位，可以 <a href="/#jobs">先登记求职意向</a>，有岗位时优先对接。</p>
     <p style="margin-top:16px"><a href="/#jobs">全部岗位资讯 →</a> · <a href="/cleaning/">保洁预约报价</a> · <a href="/security/">保安需求咨询</a></p>
   </div>
 </section>
@@ -115,6 +111,13 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <section class="section">
   <div class="wrap">
+    <p>东阳的保洁岗位有个明显特点：医院、学校这类大单位的保洁往往是整包给物业公司的，一签就是百万以上的年度项目，所以招人稳定、班次清楚。想在医院做保洁的，这类项目就是入口。</p><p>另外东阳的影视与旅游相关物业（横店一带）也有夜班值守和景区保洁岗位；建筑务工人员多，住宅小区物业岗位也常年招人。本页按东阳筛选招标与岗位，没有合适的就登记意向，有项目时通知你。</p>
+    <p class="muted" style="margin-top:14px">覆盖区域：东阳市 · 数据更新：每日 09:20 自动刷新</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
     <h2 id="area-faq">常见问题</h2>
     <div class="grid-3" style="margin-top:18px"><div class="card"><h3>东阳医院保洁怎么找？</h3><p>医院保洁一般由中标物业公司统一招人。看本页「东阳在招项目」里的医院 / 学校项目，中标后就是招人窗口期。</p></div><div class="card"><h3>东阳保洁工资多少？</h3><p>常见 3200～3800 元/月，医院、学校类项目作息规律，部分有高温补贴。</p></div><div class="card"><h3>东阳保安需要保安员证吗？</h3><p>普通门岗多数先入职再办证；正规项目会统一安排保安员证培训与备案，Lewks 可帮对接备案机构。</p></div></div>
   </div>
@@ -144,6 +147,8 @@ document.addEventListener("DOMContentLoaded", function(){
       </div>
       <div>
         <h4>说明</h4>
+        <p style="margin:0 0 6px"><a href="/security/">保安需求咨询</a> · <a href="/cleaning/">保洁预约报价</a></p>
+        <p style="margin:0 0 6px"><a href="/trust/">合作资质与保障</a> · <a href="/contact/">联系与FAQ</a></p>
         <p style="margin:0 0 6px">服务区域：金华市区（婺城、金东）及周边区县</p>
         <p style="margin:0 0 6px">响应时间：通常 2 小时内</p>
         <p style="margin:0"><a href="/privacy/">隐私政策</a></p>
@@ -165,7 +170,7 @@ document.addEventListener("DOMContentLoaded", function(){
 <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
 <script src="/assets/tenders.js?v=1"></script>
 <script src="/assets/jobs.js?v=1"></script>
-<link rel="stylesheet" href="/assets/chat.css?v=3">
+<link rel="stylesheet" href="/assets/chat.css?v=4">
 <script src="/assets/chat.js?v=1" defer></script>
 </body>
 </html>

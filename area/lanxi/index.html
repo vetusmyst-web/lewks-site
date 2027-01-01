@@ -18,7 +18,7 @@
 <meta property="og:url" content="https://www.lewks.net/area/lanxi/">
 <meta property="og:image" content="https://www.lewks.net/deer-mascot.jpg">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/style.css?v=5">
 <script src="/assets/config.js?v=3"></script>
 <script src="/assets/track.js?v=1" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "兰溪保安工资多少？", "acceptedAnswer": {"@type": "Answer", "text": "普通门岗约 3600～4300 元/月，厂区、园区岗位多包住；持证消控岗 5000 元上下。"}}, {"@type": "Question", "name": "兰溪保洁岗位有哪些？", "acceptedAnswer": {"@type": "Answer", "text": "医院学校保洁、小区与写字楼日常保洁、厂区保洁，以及乡镇的集镇保洁、河道保洁与垃圾清运。"}}, {"@type": "Question", "name": "兰溪乡镇的保洁项目怎么进？", "acceptedAnswer": {"@type": "Answer", "text": "乡镇项目由中标公司招人，看本页「兰溪在招项目」里的乡镇公告，登记时写清所在乡镇，按地区对接。"}}]}</script>
@@ -27,13 +27,16 @@
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="logo" href="/">Lewks<span>.net</span><b>乐客思</b><em>金华保安保洁对接</em></a>
+    <a class="logo" href="/">
+      <span class="logo-mark"><img src="/deer-mascot.jpg?v=2" alt="Lewks 乐客思" width="256" height="256" decoding="async"></span>
+      <span class="logo-text"><span class="logo-name">Lewks 乐客思</span><em class="logo-sub">浙江物业行业资讯门户</em></span>
+    </a>
     <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false">☰</button>
     <nav class="nav">
-      <a href="/">首页</a>
+      <a href="/#jobs">岗位资讯</a>
+      <a href="/#tender">招标资讯</a>
       <a href="/security/">保安需求</a>
       <a href="/cleaning/">保洁预约</a>
-      <a href="/trust/">合作资质与保障</a>
       <a href="/contact/">联系与FAQ</a>
     </nav>
     <a class="header-call" href="tel:19064461696">190-6446-1696</a>
@@ -54,17 +57,10 @@
 
 <section class="section">
   <div class="wrap">
-    <p>兰溪的物业需求集中在三块：城区医院、学校与住宅小区，园区的厂区门岗和厂房保洁，以及乡镇的集镇保洁、河道保洁与垃圾清运。城区岗位班次规律，园区岗位多包住，乡镇项目离家近、按年签约。</p><p>近年乡镇环卫、垃圾清运类项目多由本地公司中标，招人偏向本乡镇或邻近乡镇的居民。本页把兰溪在招项目与本地岗位筛选出来，没有合适的就先登记意向，有项目时通知。</p>
-    <p class="muted" style="margin-top:14px">覆盖区域：兰溪市 · 数据更新：每日 09:20 自动刷新</p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
     <h2 id="tender">兰溪在招项目</h2>
     <p class="lead">来自浙江政府采购网公开公告，按开标时间排序，每天 09:20 自动更新。</p>
     <div class="grid-3" id="areaTenders" style="margin-top:18px"></div>
-    <p class="muted" id="areaTenderEmpty" style="display:none;margin-top:14px">目前没有兰溪的在招公告，可以看<a href="/#tender">全省最新招标资讯</a>。</p>
+    <p class="empty-note" id="areaTenderEmpty" style="display:none;margin-top:14px">目前没有兰溪的在招公告（数据每日 09:20 从浙江政府采购网同步）。可以看 <a href="/#tender">全省最新招标资讯</a>，或 <a href="/#jobs">先登记求职意向</a>，有兰溪的项目时按地区通知你。</p>
     <p style="margin-top:16px"><a href="/#tender">查看全部招标资讯 →</a></p>
   </div>
 </section>
@@ -73,7 +69,7 @@
   <div class="wrap">
     <h2 id="jobs">兰溪岗位资讯</h2>
     <div class="grid-3" id="areaJobs" style="margin-top:18px"></div>
-    <p class="muted" id="areaJobEmpty" style="display:none;margin-top:14px">该地区暂时没有公开岗位，可以先登记求职意向，有岗位时优先对接。</p>
+    <p class="empty-note" id="areaJobEmpty" style="display:none;margin-top:14px">该地区暂时没有公开岗位，可以 <a href="/#jobs">先登记求职意向</a>，有岗位时优先对接。</p>
     <p style="margin-top:16px"><a href="/#jobs">全部岗位资讯 →</a> · <a href="/cleaning/">保洁预约报价</a> · <a href="/security/">保安需求咨询</a></p>
   </div>
 </section>
@@ -115,6 +111,13 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <section class="section">
   <div class="wrap">
+    <p>兰溪的物业需求集中在三块：城区医院、学校与住宅小区，园区的厂区门岗和厂房保洁，以及乡镇的集镇保洁、河道保洁与垃圾清运。城区岗位班次规律，园区岗位多包住，乡镇项目离家近、按年签约。</p><p>近年乡镇环卫、垃圾清运类项目多由本地公司中标，招人偏向本乡镇或邻近乡镇的居民。本页把兰溪在招项目与本地岗位筛选出来，没有合适的就先登记意向，有项目时通知。</p>
+    <p class="muted" style="margin-top:14px">覆盖区域：兰溪市 · 数据更新：每日 09:20 自动刷新</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
     <h2 id="area-faq">常见问题</h2>
     <div class="grid-3" style="margin-top:18px"><div class="card"><h3>兰溪保安工资多少？</h3><p>普通门岗约 3600～4300 元/月，厂区、园区岗位多包住；持证消控岗 5000 元上下。</p></div><div class="card"><h3>兰溪保洁岗位有哪些？</h3><p>医院学校保洁、小区与写字楼日常保洁、厂区保洁，以及乡镇的集镇保洁、河道保洁与垃圾清运。</p></div><div class="card"><h3>兰溪乡镇的保洁项目怎么进？</h3><p>乡镇项目由中标公司招人，看本页「兰溪在招项目」里的乡镇公告，登记时写清所在乡镇，按地区对接。</p></div></div>
   </div>
@@ -144,6 +147,8 @@ document.addEventListener("DOMContentLoaded", function(){
       </div>
       <div>
         <h4>说明</h4>
+        <p style="margin:0 0 6px"><a href="/security/">保安需求咨询</a> · <a href="/cleaning/">保洁预约报价</a></p>
+        <p style="margin:0 0 6px"><a href="/trust/">合作资质与保障</a> · <a href="/contact/">联系与FAQ</a></p>
         <p style="margin:0 0 6px">服务区域：金华市区（婺城、金东）及周边区县</p>
         <p style="margin:0 0 6px">响应时间：通常 2 小时内</p>
         <p style="margin:0"><a href="/privacy/">隐私政策</a></p>
@@ -165,7 +170,7 @@ document.addEventListener("DOMContentLoaded", function(){
 <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
 <script src="/assets/tenders.js?v=1"></script>
 <script src="/assets/jobs.js?v=1"></script>
-<link rel="stylesheet" href="/assets/chat.css?v=3">
+<link rel="stylesheet" href="/assets/chat.css?v=4">
 <script src="/assets/chat.js?v=1" defer></script>
 </body>
 </html>

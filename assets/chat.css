@@ -65,7 +65,7 @@
   border-bottom-right-radius: 5px;
 }
 .lk-msg.sys {
-  align-self: center; background: transparent; color: #7a8896;
+  align-self: center; background: transparent; color: #5b6b7c;
   font-size: 12.5px; padding: 2px 4px; max-width: 100%; text-align: center;
 }
 .lk-msg a { color: inherit; text-decoration: underline; }
@@ -111,4 +111,11 @@
     right: 8px; left: 8px; bottom: 8px; width: auto; max-width: none;
     height: 76vh; height: 76dvh; max-height: none; border-radius: 16px;
   }
+}
+
+/* 2027-01：小屏只留图标圆钮，减少对内容的遮挡 */
+@media (max-width: 560px) {
+  .lk-chat-fab { width: 50px; padding: 0; justify-content: center; }
+  .lk-chat-fab span { display: none; }
+  .lk-hint { color: #6b7a88; }
 }

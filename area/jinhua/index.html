@@ -18,7 +18,7 @@
 <meta property="og:url" content="https://www.lewks.net/area/jinhua/">
 <meta property="og:image" content="https://www.lewks.net/deer-mascot.jpg">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/style.css?v=5">
 <script src="/assets/config.js?v=3"></script>
 <script src="/assets/track.js?v=1" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "金华市区保安一个月多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "常见区间 3800～4500 元/月（白班门岗、包住），消控室、持证岗位 5000～6200 元/月。具体看项目、班次与是否包吃住。"}}, {"@type": "Question", "name": "在金华找保洁工作要交钱吗？", "acceptedAnswer": {"@type": "Answer", "text": "不需要。Lewks 不向求职者收费，遇到先交押金、服装费、体检费的一律不要交。"}}, {"@type": "Question", "name": "金华婺城区和金东区都有项目吗？", "acceptedAnswer": {"@type": "Answer", "text": "都有。本页的招标资讯按地区筛选，招聘岗位按所在地区标注，登记时写清楚想去的区即可。"}}]}</script>
@@ -27,13 +27,16 @@
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="logo" href="/">Lewks<span>.net</span><b>乐客思</b><em>金华保安保洁对接</em></a>
+    <a class="logo" href="/">
+      <span class="logo-mark"><img src="/deer-mascot.jpg?v=2" alt="Lewks 乐客思" width="256" height="256" decoding="async"></span>
+      <span class="logo-text"><span class="logo-name">Lewks 乐客思</span><em class="logo-sub">浙江物业行业资讯门户</em></span>
+    </a>
     <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false">☰</button>
     <nav class="nav">
-      <a href="/">首页</a>
+      <a href="/#jobs">岗位资讯</a>
+      <a href="/#tender">招标资讯</a>
       <a href="/security/">保安需求</a>
       <a href="/cleaning/">保洁预约</a>
-      <a href="/trust/">合作资质与保障</a>
       <a href="/contact/">联系与FAQ</a>
     </nav>
     <a class="header-call" href="tel:19064461696">190-6446-1696</a>
@@ -54,17 +57,10 @@
 
 <section class="section">
   <div class="wrap">
-    <p>金华市区是全市物业项目最集中的地方：写字楼、医院、学校、机关后勤、住宅小区都在婺城和金东两区，保安、保洁、工程维修三类岗位常年缺人。金义新区一带的产业园和物流园，夜班门岗与厂区保洁的缺口更大。</p><p>本页只做两件事：把金华市区（含婺城、金东）正在招标的物业 / 保洁 / 保安项目列出来，把本地岗位资讯列出来。看到合适的岗位就点「登记意向」，由 Lewks 对接；不会收求职者任何费用。</p>
-    <p class="muted" style="margin-top:14px">覆盖区域：金华市区（婺城、金东） · 数据更新：每日 09:20 自动刷新</p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
     <h2 id="tender">金华在招项目</h2>
     <p class="lead">来自浙江政府采购网公开公告，按开标时间排序，每天 09:20 自动更新。</p>
     <div class="grid-3" id="areaTenders" style="margin-top:18px"></div>
-    <p class="muted" id="areaTenderEmpty" style="display:none;margin-top:14px">目前没有金华的在招公告，可以看<a href="/#tender">全省最新招标资讯</a>。</p>
+    <p class="empty-note" id="areaTenderEmpty" style="display:none;margin-top:14px">目前没有金华的在招公告（数据每日 09:20 从浙江政府采购网同步）。可以看 <a href="/#tender">全省最新招标资讯</a>，或 <a href="/#jobs">先登记求职意向</a>，有金华的项目时按地区通知你。</p>
     <p style="margin-top:16px"><a href="/#tender">查看全部招标资讯 →</a></p>
   </div>
 </section>
@@ -73,7 +69,7 @@
   <div class="wrap">
     <h2 id="jobs">金华岗位资讯</h2>
     <div class="grid-3" id="areaJobs" style="margin-top:18px"></div>
-    <p class="muted" id="areaJobEmpty" style="display:none;margin-top:14px">该地区暂时没有公开岗位，可以先登记求职意向，有岗位时优先对接。</p>
+    <p class="empty-note" id="areaJobEmpty" style="display:none;margin-top:14px">该地区暂时没有公开岗位，可以 <a href="/#jobs">先登记求职意向</a>，有岗位时优先对接。</p>
     <p style="margin-top:16px"><a href="/#jobs">全部岗位资讯 →</a> · <a href="/cleaning/">保洁预约报价</a> · <a href="/security/">保安需求咨询</a></p>
   </div>
 </section>
@@ -115,6 +111,13 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <section class="section">
   <div class="wrap">
+    <p>金华市区是全市物业项目最集中的地方：写字楼、医院、学校、机关后勤、住宅小区都在婺城和金东两区，保安、保洁、工程维修三类岗位常年缺人。金义新区一带的产业园和物流园，夜班门岗与厂区保洁的缺口更大。</p><p>本页只做两件事：把金华市区（含婺城、金东）正在招标的物业 / 保洁 / 保安项目列出来，把本地岗位资讯列出来。看到合适的岗位就点「登记意向」，由 Lewks 对接；不会收求职者任何费用。</p>
+    <p class="muted" style="margin-top:14px">覆盖区域：金华市区（婺城、金东） · 数据更新：每日 09:20 自动刷新</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
     <h2 id="area-faq">常见问题</h2>
     <div class="grid-3" style="margin-top:18px"><div class="card"><h3>金华市区保安一个月多少钱？</h3><p>常见区间 3800～4500 元/月（白班门岗、包住），消控室、持证岗位 5000～6200 元/月。具体看项目、班次与是否包吃住。</p></div><div class="card"><h3>在金华找保洁工作要交钱吗？</h3><p>不需要。Lewks 不向求职者收费，遇到先交押金、服装费、体检费的一律不要交。</p></div><div class="card"><h3>金华婺城区和金东区都有项目吗？</h3><p>都有。本页的招标资讯按地区筛选，招聘岗位按所在地区标注，登记时写清楚想去的区即可。</p></div></div>
   </div>
@@ -144,6 +147,8 @@ document.addEventListener("DOMContentLoaded", function(){
       </div>
       <div>
         <h4>说明</h4>
+        <p style="margin:0 0 6px"><a href="/security/">保安需求咨询</a> · <a href="/cleaning/">保洁预约报价</a></p>
+        <p style="margin:0 0 6px"><a href="/trust/">合作资质与保障</a> · <a href="/contact/">联系与FAQ</a></p>
         <p style="margin:0 0 6px">服务区域：金华市区（婺城、金东）及周边区县</p>
         <p style="margin:0 0 6px">响应时间：通常 2 小时内</p>
         <p style="margin:0"><a href="/privacy/">隐私政策</a></p>
@@ -165,7 +170,7 @@ document.addEventListener("DOMContentLoaded", function(){
 <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
 <script src="/assets/tenders.js?v=1"></script>
 <script src="/assets/jobs.js?v=1"></script>
-<link rel="stylesheet" href="/assets/chat.css?v=3">
+<link rel="stylesheet" href="/assets/chat.css?v=4">
 <script src="/assets/chat.js?v=1" defer></script>
 </body>
 </html>
