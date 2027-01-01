@@ -11,7 +11,7 @@ window.LEWKS = {
   chatEndpoint: "https://api.lewks.net/chat",
 
   /* 微信二维码图片，把图片放到 assets/ 后填路径，例：assets/wechat-qr.png */
-  wechatQR: "",
+  wechatQR: "/assets/wechat-qr.png?v=1",
 
   /* 微信号（没有二维码时显示文字） */
   wechatId: "",
