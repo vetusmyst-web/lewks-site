@@ -209,6 +209,8 @@ small { color: var(--ink-3); }
 .site-footer { background: #0d2137; color: #a9bccc; padding: 44px 0 34px; font-size: 14.5px; }
 .site-footer h4 { color: #fff; font-size: 15px; margin-bottom: 10px; }
 .site-footer a { color: #cfe0ea; }
+.sub-short { display: none; }
+@media (max-width: 560px) { .sub-long { display: none; } .sub-short { display: inline; } }
 .site-footer p a, .site-footer .footer-links a { display: inline-block; padding: 7px 2px; }  /* 2027-01 触控目标 ≥40px */
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; }
 .footer-bottom { margin-top: 30px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.12); font-size: 13px; color: #7f95a7; display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: space-between; }
