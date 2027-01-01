@@ -961,7 +961,7 @@
           </div>
           <div>
             <strong>物业招标资讯</strong>
-            <small>摘要展示 · 示例数据</small>
+            <small>每日抓取 + 原文直达</small>
           </div>
         </a>
         <a class="portal-card" href="#training">
@@ -1051,77 +1051,17 @@
           <div class="sec-kicker">Public Tender Abstracts</div>
           <h2>本地物业招标资讯摘要</h2>
         </div>
-        <span class="sec-note">每日自动抓取公开渠道摘要 · 当前为版式示例</span>
+        <span class="sec-note">每日自动抓取浙江政府采购网 · 点击直达官方原文</span>
       </div>
 
       <div class="disclaimer-pill">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2" style="flex-shrink:0;margin-top:2px;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-        <div><strong>招标资讯免责：</strong>本板块资讯为自动采集公共渠道公开摘要，仅作行业资讯展示。项目报名、标书、答疑、变更、终止、废标请以官方平台最新公告为准。本站<strong>不参与投标、不代写标书、不做招投标代理</strong>，不对信息时效性、准确性承担任何责任。</div>
+        <div><strong>招标资讯免责：</strong>本板块资讯为自动采集浙江政府采购网（zfcg.czt.zj.gov.cn）公开公告摘要，仅作行业资讯展示。项目报名、标书、答疑、变更、终止、废标请以官方平台最新公告为准。本站<strong>不参与投标、不代写标书、不做招投标代理</strong>，不对信息时效性、准确性承担任何责任。</div>
       </div>
 
-      <div class="disclaimer-pill" style="background:var(--gold-soft);border-color:var(--gold-line);">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2" style="flex-shrink:0;margin-top:2px;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-        <div><strong>示例说明：</strong>下方 3 张卡片为版式示例（地点、招标人、时间均为示意），<strong>非真实公告</strong>，请勿据此报名或报价；真实公开招标数据接入后将整批替换。</div>
-      </div>
+      <div class="grid-3" id="tenderGrid"></div>
 
-      <div class="grid-3">
-        <div class="card tender-card">
-          <div>
-            <div class="tag-row" style="margin-top:0;">
-              <span class="tag">金华</span>
-              <span class="tag neutral">公开招标摘要</span>
-              <span class="tag example">示例</span>
-            </div>
-            <h3 class="card-title">金华市某政务中心2026年度物业管理服务采购公告</h3>
-            <p class="card-meta" style="margin-top:10px;">
-              <strong>招标人：</strong>金华市某某机关事务中心<br>
-              <strong>截止时间：</strong>2027-01-15 09:30
-            </p>
-          </div>
-          <div class="card-foot">
-            <span class="sec-note">来源：版式示例（非真实公告）</span>
-            <span class="sec-note" style="opacity:.7">原文链接上线后开放</span>
-          </div>
-        </div>
-
-        <div class="card tender-card">
-          <div>
-            <div class="tag-row" style="margin-top:0;">
-              <span class="tag">武义</span>
-              <span class="tag neutral">公开招标摘要</span>
-              <span class="tag example">示例</span>
-            </div>
-            <h3 class="card-title">武义县某园区保洁与绿化养护外包项目</h3>
-            <p class="card-meta" style="margin-top:10px;">
-              <strong>招标人：</strong>武义县某某开发建设有限公司<br>
-              <strong>截止时间：</strong>2027-01-18 14:00
-            </p>
-          </div>
-          <div class="card-foot">
-            <span class="sec-note">来源：版式示例（非真实公告）</span>
-            <span class="sec-note" style="opacity:.7">原文链接上线后开放</span>
-          </div>
-        </div>
-
-        <div class="card tender-card">
-          <div>
-            <div class="tag-row" style="margin-top:0;">
-              <span class="tag">义乌</span>
-              <span class="tag neutral">公开招标摘要</span>
-              <span class="tag example">示例</span>
-            </div>
-            <h3 class="card-title">义乌市某商业综合体安保秩序维护服务采购</h3>
-            <p class="card-meta" style="margin-top:10px;">
-              <strong>招标人：</strong>义乌市某某商业管理公司<br>
-              <strong>截止时间：</strong>2027-01-22 10:00
-            </p>
-          </div>
-          <div class="card-foot">
-            <span class="sec-note">来源：版式示例（非真实公告）</span>
-            <span class="sec-note" style="opacity:.7">原文链接上线后开放</span>
-          </div>
-        </div>
-      </div>
+      <p class="sec-note" id="tenderUpdated" style="margin-top:14px"></p>
     </section>
 
     <!-- 5. 技能考证培训板块 -->
@@ -1297,6 +1237,7 @@
     </div>
   </div>
 
+  <script src="/assets/tenders.js?v=1"></script>
   <script>
     const JOBS = [
       { id: "J001", title: "小区白班门岗保安", area: "武义", type: "保安", salary: "3800–4500元/月", company: "武义某住宅物业项目", desc: "门岗值守、登记来访车辆，包住，月休4天。" },
@@ -1489,7 +1430,42 @@
       }
     }
 
+    function escHtml(s) {
+      return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    }
+
+    function renderTenders() {
+      const grid = document.getElementById("tenderGrid");
+      const note = document.getElementById("tenderUpdated");
+      const d = window.LEWKS_TENDERS;
+      if (!d || !d.items || !d.items.length) {
+        grid.innerHTML = `<div class="card" style="grid-column:1/-1;text-align:center;padding:28px">暂时没有可展示的招标公告，可直接到 <a href="https://zfcg.czt.zj.gov.cn/" target="_blank" rel="noopener">浙江政府采购网</a> 查看。</div>`;
+        return;
+      }
+      grid.innerHTML = d.items.map(t => `
+        <div class="card tender-card">
+          <div>
+            <div class="tag-row" style="margin-top:0;">
+              <span class="tag">${escHtml(t.region)}</span>
+              <span class="tag neutral">${escHtml(t.method || "招标公告")}</span>${t.group ? `
+              <span class="tag neutral">${escHtml(t.group)}</span>` : ""}
+            </div>
+            <h3 class="card-title">${escHtml(t.title)}</h3>
+            <p class="card-meta" style="margin-top:10px;">
+              <strong>采购人：</strong>${escHtml(t.buyer || "—")}<br>
+              <strong>开标时间：</strong>${escHtml(t.opening)}${t.budget ? `<br><strong>预算：</strong>${escHtml(t.budget)}` : ""}
+            </p>
+          </div>
+          <div class="card-foot">
+            <span class="sec-note">来源：浙江政府采购网</span>
+            <a class="btn btn-ghost" href="${escHtml(t.url)}" target="_blank" rel="noopener noreferrer">查看官方原文 ↗</a>
+          </div>
+        </div>`).join("");
+      if (note) note.textContent = `数据来源：${d.source} · 最近更新 ${d.updated} · 仅展示尚未开标的公告`;
+    }
+
     renderJobs();
+    renderTenders();
   </script>
 </body>
 </html>
