@@ -1007,7 +1007,7 @@
           <div class="sec-kicker">Property Job Information</div>
           <h2>本地物业岗位资讯</h2>
         </div>
-        <span class="sec-note">合作企业直供资讯 · 人工核验企业资质</span>
+        <span class="sec-note" id="jobNote">合作企业直供资讯 · 人工核验企业资质</span>
       </div>
 
       <div class="disclaimer-pill">
@@ -1241,16 +1241,11 @@
     </div>
   </div>
 
+  <script src="/assets/jobs.js?v=1"></script>
   <script src="/assets/tenders.js?v=1"></script>
   <script>
-    const JOBS = [
-      { id: "J001", title: "小区白班门岗保安", area: "武义", type: "保安", salary: "3800–4500元/月", company: "武义某住宅物业项目", desc: "门岗值守、登记来访车辆，包住，月休4天。" },
-      { id: "J002", title: "园区公共区域保洁员", area: "金华", type: "保洁", salary: "3200–3800元/月", company: "金华某写字楼物业", desc: "负责楼道及大堂日常保洁，作息规律，有高温补贴。" },
-      { id: "J003", title: "物业水电工程维修工", area: "义乌", type: "物业工程", salary: "5500–7000元/月", company: "义乌某商业广场物业", desc: "需持有效电工证，负责日常水电巡检与报修处理。" },
-      { id: "J004", title: "写字楼消控室值班员", area: "杭州", type: "保安", salary: "5000–6200元/月", company: "杭州某园区物业服务公司", desc: "需持消防设施操作员证，八小时倒班，五险齐全。" },
-      { id: "J005", title: "社区居家护工（白班）", area: "宁波", type: "居家护工", salary: "4600–5800元/月", company: "宁波某社区康养服务机构", desc: "协助老人日常起居照料，就近派单，岗前有对接说明。" },
-      { id: "J006", title: "绿化养护及园区保洁", area: "温州", type: "绿化", salary: "3800–4600元/月", company: "温州某园林物业项目", desc: "负责小区草坪修剪、绿植浇灌与环境维护，不收任何押金。" }
-    ];
+    const JOB_DATA = window.LEWKS_JOBS || { items: [], sample: false, promo: {} };
+    const JOBS = JOB_DATA.items || [];
 
     let curArea = "全部";
     let curType = "全部";
@@ -1264,8 +1259,8 @@
         const matchType = curType === "全部" || j.type === curType;
         const matchKw = !kw || (j.title + j.company + j.desc + j.area + j.type).toLowerCase().includes(kw);
         return matchArea && matchType && matchKw;
-      });
-      document.getElementById("jobCountText").textContent = `共 ${list.length} 条岗位资讯`;
+      }).sort((a, b) => (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0));
+      document.getElementById("jobCountText").textContent = `共 ${list.length} 条岗位资讯${JOB_DATA.sample ? "（示例）" : ""}`;
       if (!list.length) {
         grid.innerHTML = `<div class="card" style="grid-column: 1 / -1; text-align:center; padding: 36px;">暂未找到匹配的岗位资讯，您可以直接登记您的求职意向。<br><br><button class="btn btn-primary" onclick="openModal('jobLead')">免费登记求职意向</button></div>`;
         return;
@@ -1278,9 +1273,11 @@
               <span class="salary-tag">${j.salary}</span>
             </div>
             <div class="tag-row">
+              ${j.pinned ? '<span class="tag example">置顶</span>' : ''}
               <span class="tag">${j.area}</span>
               <span class="tag neutral">${j.type}</span>
               <span class="tag neutral">编号 ${j.id}</span>
+              ${j.sample ? '<span class="tag neutral">示例</span>' : ''}
             </div>
             <p class="card-meta"><strong>${j.company}</strong><br>${j.desc}</p>
           </div>
@@ -1356,6 +1353,8 @@
           <div class="form-group"><label>工作地点 *</label><input name="工作地点" required placeholder="浙江具体城市与区域（如：杭州滨江 / 金华武义）" /></div>
           <div class="form-group"><label>岗位描述与薪资 *</label><textarea name="岗位描述" required rows="3" placeholder="请写明岗位职责、作息、参考薪资"></textarea></div>
           <div class="form-group"><label>联系人与电话 *</label><input name="联系人" required placeholder="例如：王经理 138xxxxxxxx" /></div>
+          <div class="form-group"><label>置顶推广（可选）</label><select name="置顶推广"><option>不需要，免费展示</option><option>置顶 7 天（¥${(JOB_DATA.promo && JOB_DATA.promo.week) || 49}）</option><option>置顶 30 天（¥${(JOB_DATA.promo && JOB_DATA.promo.month) || 129}）</option></select></div>
+          <p class="sec-note" style="margin:-6px 0 0">选置顶的：提交后加微信 190-6446-1696 或电话确认，人工收款后置顶；不选则免费展示。</p>
         `;
         agreeWrap.style.display = "flex";
         agreeCheck.required = true;
@@ -1466,6 +1465,11 @@
           </div>
         </div>`).join("");
       if (note) note.textContent = `数据来源：${d.source} · 最近更新 ${d.updated} · 仅展示尚未开标的公告`;
+    }
+
+    if (JOB_DATA.sample) {
+      const jn = document.getElementById("jobNote");
+      if (jn) jn.textContent = "当前为版式示例 · 真实岗位由合作企业提交后替换";
     }
 
     renderJobs();
