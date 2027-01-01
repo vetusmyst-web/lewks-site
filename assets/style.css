@@ -2,9 +2,9 @@
 :root {
   --navy: #10263f;
   --navy-2: #1b3a5c;
-  --teal: #0e7f86;
-  --teal-dark: #0a6268;
-  --teal-soft: #e6f4f4;
+  --teal: #2563eb;      /* 2027-01 与首页统一成蓝色主色 */
+  --teal-dark: #1d4ed8;
+  --teal-soft: #eff6ff;
   --ink: #1c2733;
   --ink-2: #4a5966;
   --ink-3: #7a8896;

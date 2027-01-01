@@ -6,17 +6,18 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>鹿克斯 lewks.net｜浙江物业行业资讯平台（金华·武义·义乌·杭州·宁波）</title>
+  <link rel="stylesheet" href="/assets/chat.css?v=3" />
+  <title>Lewks 乐客思｜浙江物业行业资讯平台（金华·武义·义乌·杭州·宁波）</title>
   <link rel="canonical" href="https://www.lewks.net/" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="鹿克斯 lewks.net" />
+  <meta property="og:site_name" content="Lewks 乐客思" />
   <meta property="og:locale" content="zh_CN" />
-  <meta property="og:title" content="鹿克斯 lewks.net｜浙江物业行业资讯平台（金华·武义·义乌·杭州·宁波）" />
-  <meta property="og:description" content="鹿克斯 lewks.net 为浙江地区物业行业资讯平台，涵盖杭州、宁波、金华、武义、义乌、温州等浙江各地市，提供物业岗位资讯、本地物业招标资讯摘要及技能考证意向登记。" />
+  <meta property="og:title" content="Lewks 乐客思｜浙江物业行业资讯平台（金华·武义·义乌·杭州·宁波）" />
+  <meta property="og:description" content="Lewks 乐客思 为浙江地区物业行业资讯平台，涵盖杭州、宁波、金华、武义、义乌、温州等浙江各地市，提供物业岗位资讯、本地物业招标资讯摘要及技能考证意向登记。" />
   <meta property="og:url" content="https://www.lewks.net/" />
   <meta property="og:image" content="https://www.lewks.net/deer-mascot.jpg" />
   <meta name="twitter:card" content="summary" />
-  <meta name="description" content="鹿克斯 lewks.net 为浙江地区物业行业资讯平台，涵盖杭州、宁波、金华、武义、义乌、温州等浙江各地市，提供物业岗位资讯、本地物业招标资讯摘要及技能考证意向登记。" />
+  <meta name="description" content="Lewks 乐客思 为浙江地区物业行业资讯平台，涵盖杭州、宁波、金华、武义、义乌、温州等浙江各地市，提供物业岗位资讯、本地物业招标资讯摘要及技能考证意向登记。" />
   <style>
     :root {
       --bg: #f4f6fa;
@@ -860,6 +861,10 @@
     .metric strong { font-size: 21px; }
     .metric span { color: #a8b7c8; line-height: 1.5; display: block; margin-top: 2px; }
     .sec-note { color: #55657a; }
+    .nav-call { display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 10px;
+      background: var(--brand-soft); color: var(--brand); font-weight: 700; font-size: 14px; text-decoration: none; white-space: nowrap; }
+    .nav-call:hover { background: #dbeafe; }
+    @media (max-width: 560px) { .nav-call { padding: 8px 10px; } .nav-call-num { display: none; } }
     .hero h1 { font-size: 42px; }
     @media (max-width: 960px) { .hero h1 { font-size: 30px; } }
     @media (max-width: 560px) { .hero h1 { font-size: 27px; } }
@@ -882,12 +887,12 @@
       <div class="compliance-inner">
         <div class="compliance-summary">
           <span class="compliance-badge">平台合规声明</span>
-          <span>鹿克斯 lewks.net 为<strong>行业资讯平台</strong>（非中介、非办学、非招标代理），<strong>不向求职者收取任何意向登记服务费</strong>。</span>
+          <span>Lewks 乐客思 为<strong>行业资讯平台</strong>（非中介、非办学、非招标代理），<strong>不向求职者收取任何意向登记服务费</strong>。</span>
         </div>
         <button class="compliance-toggle" onclick="document.getElementById('fullCompliance').classList.toggle('open')">展开完整声明 ▾</button>
       </div>
       <div class="compliance-full" id="fullCompliance">
-        ⚠️ 提示：鹿克斯 lewks.net 为<strong>行业资讯平台</strong>，非人力资源中介机构、非职业办学机构、非招投标代理机构。岗位、培训、招标资讯由合作企业 / 公共政务渠道提供；本站仅收集意向线索、展示资讯摘要，<strong>不参与劳务合同签订、培训缴费、投标报名</strong>，所有交易纠纷由当事双方自行协商处理。本站<strong>不向求职者收取任何意向登记服务费</strong>。
+        ⚠️ 提示：Lewks 乐客思 为<strong>行业资讯平台</strong>，非人力资源中介机构、非职业办学机构、非招投标代理机构。岗位、培训、招标资讯由合作企业 / 公共政务渠道提供；本站仅收集意向线索、展示资讯摘要，<strong>不参与劳务合同签订、培训缴费、投标报名</strong>，所有交易纠纷由当事双方自行协商处理。本站<strong>不向求职者收取任何意向登记服务费</strong>。
       </div>
     </div>
   </div>
@@ -896,9 +901,9 @@
   <header>
     <div class="container nav-inner">
       <a class="brand" href="#">
-        <div class="brand-mark"><img src="deer-mascot.jpg?v=2" alt="鹿克斯品牌形象" width="256" height="256" decoding="async" /></div>
+        <div class="brand-mark"><img src="deer-mascot.jpg?v=2" alt="Lewks 乐客思 品牌形象" width="256" height="256" decoding="async" /></div>
         <div class="brand-text">
-          <span class="brand-name">鹿克斯 lewks.net</span>
+          <span class="brand-name">Lewks 乐客思</span>
           <span class="brand-sub">浙江物业行业资讯门户</span>
         </div>
       </a>
@@ -909,6 +914,7 @@
         <a href="#faq">常见问题</a>
       </nav>
       <div class="nav-actions">
+        <a class="nav-call" href="tel:19064461696" aria-label="拨打电话 190-6446-1696"><span class="nav-call-ico">☎</span><span class="nav-call-num">190-6446-1696</span></a>
         <button class="btn btn-ghost" onclick="openModal('jobSubmit')">企业发布</button>
         <button class="btn btn-primary" onclick="openModal('jobLead')">免费意向登记</button>
       </div>
@@ -920,7 +926,7 @@
     <div class="container hero-grid">
       <div class="hero">
         <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;flex-wrap:wrap;">
-          <div class="mascot-showcase"><img src="deer-mascot.jpg?v=2" alt="鹿克斯吉祥物" width="256" height="256" decoding="async" fetchpriority="high" /></div>
+          <div class="mascot-showcase"><img src="deer-mascot.jpg?v=2" alt="Lewks 乐客思 吉祥物" width="256" height="256" decoding="async" fetchpriority="high" /></div>
           <div class="hero-pill" style="margin-bottom:0;">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             浙江物业资讯 · 登记全程免费 · 授权合规对接
@@ -1080,7 +1086,7 @@
 
       <div class="disclaimer-pill">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2" style="flex-shrink:0;margin-top:2px;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-        <div><strong>技能培训板块免责：</strong>鹿克斯不是办学机构，不开班授课、不代收学费、不组织考试发证。课程、费用、考试、证书全部由具备正规办学许可的备案培训机构独立负责。本站不承诺证书考取、不承诺持证后就业。勾选同意即代表授权本站推送您的考证意向给备案培训机构对接。</div>
+        <div><strong>技能培训板块免责：</strong>Lewks 乐客思不是办学机构，不开班授课、不代收学费、不组织考试发证。课程、费用、考试、证书全部由具备正规办学许可的备案培训机构独立负责。本站不承诺证书考取、不承诺持证后就业。勾选同意即代表授权本站推送您的考证意向给备案培训机构对接。</div>
       </div>
 
       <div class="grid-3">
@@ -1177,7 +1183,7 @@
       <div class="faq-grid">
         <div class="faq-card">
           <h4><span class="faq-q">Q</span>工友登记求职意向需要收费吗？</h4>
-          <p>完全免费。鹿克斯不向求职者收取任何登记费、押金、服装费或中介费，遇到收费均属诈骗。</p>
+          <p>完全免费。Lewks 乐客思不向求职者收取任何登记费、押金、服装费或中介费，遇到收费均属诈骗。</p>
         </div>
         <div class="faq-card">
           <h4><span class="faq-q">Q</span>提交意向后多久会有人联系我？</h4>
@@ -1205,7 +1211,7 @@
         </div>
         <div>
           <h4>培训考证免责</h4>
-          <p>鹿克斯非办学机构，不授课、不代收学费、不组织考试发证，相关责任由备案培训机构独立承担。</p>
+          <p>Lewks 乐客思非办学机构，不授课、不代收学费、不组织考试发证，相关责任由备案培训机构独立承担。</p>
         </div>
         <div>
           <h4>招标与隐私说明</h4>
@@ -1213,8 +1219,8 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 鹿克斯 lewks.net · 浙江物业行业资讯平台</span>
-        <span>企业发布或合作咨询请点击页面顶部“企业发布”</span>
+        <span>© 2026 Lewks 乐客思 · 浙江物业行业资讯平台</span>
+        <span>运营：Lewks 乐客思（个人运营）· <a href="tel:19064461696" style="color:#cbd5e1">电话 190-6446-1696</a> · 微信二维码见「联系与FAQ」页</span>
       </div>
     </div>
   </footer>
@@ -1241,6 +1247,8 @@
     </div>
   </div>
 
+  <script src="/assets/config.js?v=3"></script>
+  <script src="/assets/chat.js?v=1"></script>
   <script src="/assets/jobs.js?v=1"></script>
   <script src="/assets/tenders.js?v=1"></script>
   <script>
@@ -1333,7 +1341,7 @@
         `;
         agreeWrap.style.display = "flex";
         agreeCheck.required = true;
-        agreeText.innerHTML = "我已阅读隐私说明与用工板块免责，<strong>同意鹿克斯将本人求职意向信息交付合作用工企业联系本人。</strong>";
+        agreeText.innerHTML = "我已阅读隐私说明与用工板块免责，<strong>同意 Lewks 乐客思将本人求职意向信息交付合作用工企业联系本人。</strong>";
       } else if (mode === "trainLead") {
         title.textContent = "技能考证意向登记";
         fields.innerHTML = `
@@ -1344,7 +1352,7 @@
         `;
         agreeWrap.style.display = "flex";
         agreeCheck.required = true;
-        agreeText.innerHTML = "我已阅读隐私说明与培训板块免责，<strong>同意鹿克斯将本人考证意向信息交付备案职业培训学校联系本人。</strong>";
+        agreeText.innerHTML = "我已阅读隐私说明与培训板块免责，<strong>同意 Lewks 乐客思将本人考证意向信息交付备案职业培训学校联系本人。</strong>";
       } else if (mode === "jobSubmit") {
         title.textContent = "企业提交岗位资讯";
         fields.innerHTML = `
@@ -1387,10 +1395,10 @@
 
       const fd = new FormData(e.target);
       const subjects = {
-        jobLead: "【鹿克斯】工友求职意向登记",
-        trainLead: "【鹿克斯】技能考证意向登记",
-        jobSubmit: "【鹿克斯】企业提交岗位资讯",
-        jobClose: "【鹿克斯】企业申请下架岗位"
+        jobLead: "【Lewks 乐客思】工友求职意向登记",
+        trainLead: "【Lewks 乐客思】技能考证意向登记",
+        jobSubmit: "【Lewks 乐客思】企业提交岗位资讯",
+        jobClose: "【Lewks 乐客思】企业申请下架岗位"
       };
       const payload = {
         _subject: subjects[curMode] || "【Lewks 新线索】",
